@@ -59,11 +59,11 @@
   other terminal behavior uses Ghostty's defaults.
 * Reload the config with `Command-Shift-,` after editing it.
 
-### Github/Gitlab
-* Generate SSH key pair and add to Github/Gitlab
-
-### Vim (TODO - get rid of old plugins)
-* Install Plugins via Vundle by running :PluginInstall
+### GitHub
+* Authenticate with GitHub:
+    ```sh
+    gh auth login
+    ```
 
 ### Alfred (TODO)
 * Register Powerpack License
